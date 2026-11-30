@@ -7,10 +7,8 @@ class GestorInventarioTest {
 
     @Test
     void probarCalcularPrecioFinal() {
-
         // Arrange
         GestorInventario gestor = new GestorInventario();
-
         // Act
         double sinDescuento =
                 gestor.calcularPrecioFinal(100, 0, false);
@@ -20,7 +18,6 @@ class GestorInventarioTest {
 
         double clienteFrecuente =
                 gestor.calcularPrecioFinal(100, 0, true);
-
         // Assert
         assertEquals(100.0, sinDescuento, 0.001);
         assertEquals(0.0, descuentoCompleto, 0.001);
@@ -38,17 +35,14 @@ class GestorInventarioTest {
 
     @Test
     void probarHayStockSuficiente() {
-
         // Arrange
         GestorInventario gestor = new GestorInventario();
-
         // Act
         boolean stockExacto = gestor.hayStockSuficiente(10, 10);
         boolean stockMayor = gestor.hayStockSuficiente(15, 10);
         boolean stockInsuficiente = gestor.hayStockSuficiente(5, 10);
         boolean stockNegativo = gestor.hayStockSuficiente(-5, 2);
         boolean cantidadInvalida = gestor.hayStockSuficiente(10, 0);
-
         // Assert
         assertTrue(stockExacto);
         assertTrue(stockMayor);
@@ -59,15 +53,12 @@ class GestorInventarioTest {
 
     @Test
     void probarGenerarCodigoLote() {
-
         // Arrange
         GestorInventario gestor = new GestorInventario();
-
         // Act
         String codigo = gestor.generarCodigoLote("medicamento", 10);
         String categoriaNula = gestor.generarCodigoLote(null, 10);
         String categoriaVacia = gestor.generarCodigoLote("   ", 10);
-
         // Assert
         assertEquals("MEDICAMENTO-10", codigo);
         assertNull(categoriaNula);
