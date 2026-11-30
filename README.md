@@ -1,8 +1,8 @@
 # ADA 5: Pruebas Unitarias, Corrección de Defectos y Documentación con Javadoc
 
 **Asignatura:** Construcción de Software  
-**Institución:** Facultad de Matemáticas - Universidad Autónoma de Yucatán (UADY)  
-**Autor:** Agustín Emanuel Dzib Martínez  
+Facultad de Matemáticas - Universidad Autónoma de Yucatán (UADY)  
+**Estudiante** Agustín Emanuel Dzib Martínez  
 
 ---
 
